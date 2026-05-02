@@ -1,0 +1,9 @@
+imprimir("Ingrese A: ")
+entrada (A)
+imprimir("Ingrese B: ")
+entrada(B)
+imprimir ("Su multiplicacion es:", A*B)
+
+A := A + B
+imprimir ("El valor de A es", A)
+imprimir("El valor de A+B es ", A+B, " y el de B es ", B)                                                                                                                                                                                                                                                                                                                 v

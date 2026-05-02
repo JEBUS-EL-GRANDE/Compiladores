@@ -1,0 +1,68 @@
+#01--------------------------------------------------
+imprimir("Ingrese A: ")
+entrada (A)
+imprimir("Ingrese B: ")
+entrada(B)
+imprimir ("Su multiplicacion es:", A*B)
+
+A := A + B
+imprimir ("El valor de A es", A)
+imprimir("El valor de A+B es ", A+B, " y el de B es ", B)
+si A=0 imprimir ("A vale cero")
+
+Solucion)
+Ingrese A: 8
+Ingrese B: 5
+Su multiplicacion es: 40
+El valor de A es 13
+El valor de A+B es 18 y de B es 5
+#02--------------------------------------------------
+imprimir ("Ingrese valor positivo para A: ")
+Entrada(A)
+mientras a < 0
+imprimir ("Ingrese valor positivo para A: ")
+Entrada(A)
+finm
+si a >= 0
+A := A + 1
+si A=3
+imprimir("A es igual a 3")
+#03---------------------------------------------------
+imprimir("Ingrese el valor de N: ")
+Entrada(N)
+Factorial_1 := 1
+I := 1
+mientras I <= N
+Factorial_1 := Factorial_1 * I
+I := I + 1
+Finm
+imprimir("El factorial de N es: ", Factorial_1)
+
+#04---------------------------------------------------
+imprimir("Fibonacci, terminos de desea calcular? ")
+Entrada(N)
+Fibonaci1 := 1
+Fibonaci2 := 1
+Contador := 2
+imprimir("Fibonacci: 1")
+si N <= 1
+N := 0
+imprimir("Fibonacci: 1")
+mientras Contador <= N
+    FibSiguiente := Fibonaci1 + Fibonaci2
+Contador := Contador + 1
+imprimir("Fibonacci: ", FibSiguiente)
+Fibonaci1 := Fibonaci2
+Fibonaci2 := FibSiguiente
+Finm
+#06---------------------------------------------------
+imprimir("Ingrese A: ")
+entrada (A)
+si A=0
+imprimir ("A vale cero")
+#07---------------------------------------------------
+imprimir("Ingrese A: ")
+entrada (A)
+mientras A < 10
+    A := A + 1
+imprimir(A)
