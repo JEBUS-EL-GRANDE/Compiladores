@@ -11,8 +11,8 @@ public class Interprete {
     File arch;
     Analex A;
     public Interprete() {
-        arch = new File(
-                "C:\\Users\\HP\\IdeaProjects\\Interprete_(1)\\Interprete\\Interprete\\src\\main\\java\\micompilador\\miprog.329");
+        arch = new File("src/main/java/micompilador/miprog.329");
+                //"C:\\Users\\HP\\IdeaProjects\\Interprete_(1)\\Interprete\\Interprete\\src\\main\\java\\micompilador\\miprog.329");
         A = new Analex(arch);
         A.avanzar();
     }
