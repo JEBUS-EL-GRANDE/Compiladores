@@ -1,15 +1,22 @@
 # Interprete
 
-Intrprete de un lenguaje de programacion simple implementado en Java con Maven. El proyecto analiza y ejecuta programas escritos con sintaxis en español.
+***Intrprete de un lenguaje de programacion simple implementado en Java con Maven. El proyecto analiza y ejecuta programas escritos con sintaxis en español.***
+### Proyecto compilado
+![imagen de mi proyecto ya compilado](readMeIMG/img1.png "imagen de mi proyecto ya compilado")
+
+### Proyecto otro ejercicio
+![imagen de mi proyecto ya compilado](readMeIMG/img2.png "imagen de mi proyecto ya compilado")
+
+***gran parte de este proyecto fue creado a mano junto al ingeniero quien nos explico todas las funciones que debia tener y como el codigo en espanol debia reaccionar al momento de compilarse, esta materia fue bastante complicada en ese aspecto, tabien se vio algunos diagramas de flujo bastan raros de como es que un lenguaje de programacion logra entender las funciones variables o una simple coma o un parentesis o un mayorQue o que pueda reconocer los simbolos de aritmetica basica***
 
 ## Estructura del proyecto
 
 ```
 Interprete/
-├── pom.xml                          # Configuración de Maven (Java 23)
+├── pom.xml                          # Configuracion de Maven (Java 23)
 ├── src/main/java/micompilador/
 │   ├── Main.java                    # Punto de entrada
-│   ├── Interprete.java              # Intérprete principal (sintaxis y ejecución)
+│   ├── Interprete.java              # Interprete principal (sintaxis y ejecución)
 │   ├── Analex.java                  # Analizador léxico (scanner)
 │   ├── Multilinea.java              # Manejador de archivo como matriz de caracteres
 │   ├── Token.java                   # Representación de un token
